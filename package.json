@@ -1,0 +1,14 @@
+{
+  "name": "responsive-landing-page",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix clinics run dev",
+    "build": "npm --prefix clinics run build",
+    "preview": "npm --prefix clinics run preview",
+    "lint": "npm --prefix clinics run lint"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.2",
+    "tailwindcss": "^4.3.2"
+  }
+}
